@@ -1,1 +1,1 @@
-window.VAULT_ORIGIN = "https://fri-single-bachelor-architectural.trycloudflare.com";
+window.VAULT_ORIGIN = "https://released-emission-trusted-nature.trycloudflare.com";
