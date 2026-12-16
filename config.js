@@ -1,1 +1,1 @@
-window.VAULT_ORIGIN = "https://released-emission-trusted-nature.trycloudflare.com";
+window.VAULT_ORIGIN = "https://alternatively-wrap-dimensional-resistance.trycloudflare.com";
