@@ -1,1 +1,1 @@
-window.VAULT_ORIGIN = "https://alternatively-wrap-dimensional-resistance.trycloudflare.com";
+window.VAULT_ORIGIN = "https://leads-domains-adaptive-negotiations.trycloudflare.com";
