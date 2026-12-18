@@ -1,1 +1,1 @@
-window.VAULT_ORIGIN = "https://leads-domains-adaptive-negotiations.trycloudflare.com";
+window.VAULT_ORIGIN = "https://commentary-drove-dns-release.trycloudflare.com";
